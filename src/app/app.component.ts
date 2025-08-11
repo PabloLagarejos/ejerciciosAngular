@@ -1,13 +1,14 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { BuscadorComponent } from './buscador/buscador.component';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  imports: [BuscadorComponent],
+  template: `
+    <h1>Buscador de Universidades</h1>
+    <app-buscador></app-buscador>
+  `
 })
-export class AppComponent {
-  title = 'buscador-universidades';
-}
+export class AppComponent {}
+

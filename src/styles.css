@@ -1,1 +1,143 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Great+Vibes&display=swap');
+
+body {
+  background: linear-gradient(to bottom, #fef6e4, #f2e8c9);
+  font-family: 'Cinzel', serif;
+  color: #3b2f2f;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3rem;
+  text-align: center;
+  margin-top: 2rem;
+  color: #5a1a01;
+  text-shadow: 1px 1px 1px #bfa76f;
+  border-bottom: 3px double #bfa76f;
+  padding-bottom: 0.5rem;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+input, select {
+  display: block;
+  margin: 2rem auto;
+  padding: 1rem;
+  width: 80%;
+  max-width: 500px;
+  font-size: 1.2rem;
+  border: 2px solid #bfa76f;
+  border-radius: 8px;
+  background-color: #fffaf0;
+  font-family: 'Cinzel', serif;
+  color: #3b2f2f;
+  box-shadow: 2px 2px 5px rgba(90, 26, 1, 0.2);
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  width: 80%;
+  margin: 2rem auto;
+}
+
+li {
+  background-color: #fffdf7;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid #bfa76f;
+  border-left: 5px solid #5a1a01;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+p {
+  text-align: center;
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #5a1a01;
+}
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+  
+  input, select {
+    width: 90%;
+  }
+  
+  li {
+    font-size: 1rem;
+  }
+}
+select {
+  display: block;
+  margin: 2rem auto;
+  padding: 1rem;
+  width: 80%;
+  max-width: 500px;
+  font-size: 1.2rem;
+  border: 2px solid #bfa76f;
+  border-radius: 8px;
+  background-color: #fffaf0;
+  font-family: 'Cinzel', serif;
+  color: #3b2f2f;
+  box-shadow: 2px 2px 5px rgba(90, 26, 1, 0.2);
+}
+/* Enlaces barrocos con icono y animación */
+.uni-link {
+  position: relative;
+  font-weight: 700;
+  text-decoration: none;
+  color: #5a1a01;
+  padding-right: 1.6rem; /* espacio para el icono */
+  transition: transform 180ms ease, color 180ms ease;
+  border-bottom: 2px solid transparent;
+  background-image:
+    linear-gradient(to right, #bfa76f, #d9c38a);
+  background-size: 0% 2px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+}
+
+.uni-link:hover,
+.uni-link:focus {
+  color: #8d2a05;
+  transform: translateY(-1px);
+  background-size: 100% 2px; /* subrayado dorado animado */
+}
+
+/* Icono externo con leve brillo */
+.ext-icon {
+  position: absolute;
+  right: 0.2rem;
+  top: 50%;
+  transform: translateY(-52%);
+  display: inline-flex;
+  opacity: 0.85;
+  transition: transform 180ms ease, opacity 180ms ease, filter 180ms ease;
+  filter: drop-shadow(0 0 1px rgba(191,167,111,0.6));
+}
+
+.uni-link:hover .ext-icon,
+.uni-link:focus .ext-icon {
+  transform: translateY(-58%) scale(1.05);
+  opacity: 1;
+}
+
+/* Coloreado del SVG a tono dorado */
+.ext-icon svg {
+  fill: #bfa76f;
+}
+
+/* País en estilo más discreto */
+.country {
+  color: #6b4a3a;
+  opacity: 0.9;
+  font-style: italic;
+  margin-left: 0.25rem;
+}
